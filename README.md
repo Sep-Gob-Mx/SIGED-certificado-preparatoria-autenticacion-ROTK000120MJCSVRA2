@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-ROTK000120MJCSVRA2
+ROTK000120MJCSVRA2
